@@ -1,17 +1,3 @@
----
-title: Content Repurposing Pipeline
-emoji: 🎬
-colorFrom: purple
-colorTo: blue
-sdk: gradio
-sdk_version: 5.9.1
-app_file: app.py
-pinned: false
-license: mit
-short_description: AI content repurposing for Twitter LinkedIn email
-python_version: "3.10"
----
-
 # Content Repurposing Pipeline
 
 Turns one source into Twitter threads, LinkedIn posts, email newsletters, and short form hooks.
